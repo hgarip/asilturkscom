@@ -1,0 +1,7 @@
+.next
+.vscode
+/node_modules
+/template_n
+.env*
+.DS_Store
+npm-debug.log*
